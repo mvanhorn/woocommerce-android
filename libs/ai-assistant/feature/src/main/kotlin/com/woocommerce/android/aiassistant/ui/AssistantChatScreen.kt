@@ -438,7 +438,7 @@ private fun AssistantMessageBubble(
         modifier = modifier
             .fillMaxWidth()
             .semantics(mergeDescendants = true) { contentDescription = description },
-        verticalArrangement = Arrangement.spacedBy(8.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
         displaySegments.forEach { segment ->
             Row(
